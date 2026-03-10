@@ -99,3 +99,17 @@ applywise-ai/
 
 ## 👨‍💻 Author
 Jayanth Sai Karanam
+
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/8effb34b-b634-43eb-833c-5a5e813d350b" />
+
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/4799be03-f136-4ecd-b73a-84f414f1c440" />
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/423efc58-20d1-40cb-808e-a5a8e2dbee80" />
+
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/6ce86a3c-0650-48b4-9c16-3e95485218e6" />
+
+
+
